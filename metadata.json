@@ -1,0 +1,8 @@
+{
+  "name": "J.A.R.V.I.S ",
+  "description": "A high-tech, multi-device dashboard for an autonomous AI assistant named JARVIS, featuring real-time task management and system monitoring visualization.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
